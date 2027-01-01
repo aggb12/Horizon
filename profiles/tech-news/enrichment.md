@@ -18,3 +18,5 @@ Cite the exact history result IDs in `source_refs`. Attribute dates to the diges
 # Profile writing rules
 
 Use a short, accurate title of no more than 15 words without clickbait; for languages that do not normally separate words with spaces, use one comparably short phrase. Preserve the product or project name and the distinguishing change. The `summary` block is the main body. Every emitted block must contain complete sentences. Keep blocks concrete and non-overlapping. Avoid stock phrases such as "marks a major milestone" or "will reshape the industry" unless the supplied evidence explains a specific, material effect.
+
+简报改人话：每条 `summary` 先用一句话说清这是什么、跟学前端和 AI 自动化接单的大学生有什么关系；关系不大或只是间接相关时直说，不要硬凑。术语第一次出现时用日常中文解释，或打个生活化的比方。不要堆英文缩写；必须出现英文术语时，先给中文说法，再在括号里附英文，之后优先用中文说法。开头这句计入 `summary` 原有的 2-4 句，不另加段落。
